@@ -81,9 +81,59 @@ h2:after{content:"";display:block;width:64px;height:3px;margin:12px auto 0;backg
 .mail a{color:var(--pink)}
 footer{padding:26px 20px 40px;text-align:center;color:#8d7a86;font-size:.82rem;background:#0d0710}
 @media (prefers-reduced-motion:reduce){.petals i{animation:none}}
+
+/* NAV */
+.topnav{position:sticky;top:0;z-index:20;background:rgba(10,10,12,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topnav ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 6px;max-width:1060px;margin:0 auto;padding:8px 12px}
+.topnav a{display:block;padding:6px 14px;border-radius:999px;text-decoration:none;font-size:.92rem;color:#ffd3e6}
+.topnav a:hover,.topnav a:focus{background:rgba(230,51,154,.18)}
+.topnav a.hl{background:linear-gradient(90deg,var(--deep),var(--magenta));color:#fff;font-weight:600}
+/* PRODUCTS */
+.prodimg{display:block;width:100%;max-width:620px;height:auto;margin:8px auto 30px;border-radius:20px;border:1px solid var(--line);box-shadow:0 20px 60px rgba(230,51,154,.25)}
+.prods{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:18px}
+.prod{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 18px 20px;text-align:center;overflow:hidden}
+.prod:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--red),var(--magenta))}
+.pico{width:64px;height:64px;margin:4px auto 12px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,rgba(255,126,182,.28),rgba(179,18,111,.18));border:1px solid rgba(255,126,182,.45);box-shadow:0 0 22px rgba(230,51,154,.25)}
+.pico svg{width:36px;height:36px}
+.prod h3{font-size:1.08rem;color:#ffd3e6;margin-bottom:6px}
+.prod p{color:var(--muted);font-size:.9rem;flex:1}
+.soon{align-self:center;margin-top:12px;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--pink);border:1px solid var(--magenta);border-radius:999px;padding:2px 10px}
+.pprice{margin-top:8px;font-size:1.45rem;font-weight:700;color:#fff}
+.pprice small{display:block;font-size:.72rem;font-weight:400;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.flag{margin-top:26px;display:grid;grid-template-columns:1.1fr 1fr;gap:26px;align-items:center;border-radius:22px;padding:34px 32px;background:linear-gradient(160deg,#4a0b2c,#b3126f 70%,#e6339a);box-shadow:0 20px 60px rgba(230,51,154,.3)}
+.flag .lbl{display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:3px 12px;border-radius:999px;background:rgba(255,255,255,.16)}
+.flag h3{font-family:'Noto Serif JP',serif;font-size:clamp(1.3rem,4vw,1.7rem);margin:12px 0 10px;color:#fff}
+.flag ul{list-style:none}
+.flag li{padding:6px 0 6px 28px;position:relative;color:#fbe6f0;font-size:.96rem}
+.flag li:before{content:"✿";position:absolute;left:0;color:#ffd3e6}
+.flag .side{text-align:center}
+.flag .amt{font-size:clamp(2.4rem,8vw,3.4rem);font-weight:700;line-height:1.1}
+.flag .amt small{display:block;font-size:.3em;font-weight:400;letter-spacing:.1em;text-transform:uppercase;opacity:.9}
+.flag .vat{opacity:.85;font-size:.9rem;margin-bottom:18px}
+.btn.light{background:#fff;color:var(--deep);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.btn.sm{padding:13px 28px;font-size:1rem}
+.who{margin-top:40px}
+.who h3{font-family:'Noto Serif JP',serif;font-size:1.3rem;text-align:center;margin-bottom:16px;color:var(--pink)}
+.whogrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.whogrid div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 16px 44px;position:relative;color:#eadde5;font-size:.94rem}
+.whogrid div:before{content:"✿";position:absolute;left:16px;top:16px;color:var(--magenta)}
+.pnote{margin:26px auto 0;max-width:820px;text-align:center;font-size:.84rem;color:#a8959f}
+.preorder{text-align:center;margin-top:22px}
+@media (max-width:720px){.flag{grid-template-columns:1fr;padding:28px 22px}.prods{grid-template-columns:repeat(2,1fr);gap:12px}.prod{padding:20px 12px 16px}}
+@media (max-width:400px){.prods{grid-template-columns:1fr}.topnav a{padding:5px 10px;font-size:.86rem}}
 </style>
 </head>
 <body>
+
+<nav class="topnav" aria-label="Main">
+  <ul>
+    <li><a href="#program">Program</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a class="hl" href="#products">Products</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
 
 <header class="hero">
   <div class="petals" aria-hidden="true"></div>
@@ -188,6 +238,51 @@ footer{padding:26px 20px 40px;text-align:center;color:#8d7a86;font-size:.82rem;b
         <p class="d">Personal coaching plan and program customization.</p>
       </div>
     </div>
+  </section>
+
+  <section id="products">
+    <h2>Wagi-San Pelvic Wellness product line</h2>
+    <p class="sub">Strengthen. Care. Relax. Feel good.</p>
+    <img class="prodimg" src="products-poster.jpg" width="1200" height="1275" loading="lazy" decoding="async" alt="Wagi-San pelvic floor wellness product line poster: Wagi-San Plus supplement, Care cream, pelvic floor trainer, Refresh spray and Tea, with trainer Jani Lautala">
+    <div class="prods">
+      <article class="prod"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="#ff9ac8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="7" width="12" height="14" rx="2.5"/><path d="M8 7V4.5A1.5 1.5 0 0 1 9.5 3h5A1.5 1.5 0 0 1 16 4.5V7"/><path d="M12 11v6M9 14h6"/></svg></div><h3>Wagi-San Plus</h3><p>Wellness supplement concept. Nutritional content to be defined by research and regulations.</p><span class="soon">Coming soon</span><div class="pprice"><small>Target price</small>24,90 €</div></article>
+      <article class="prod"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="#ff9ac8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 9h8l.8 11a1.5 1.5 0 0 1-1.5 1.6H8.7A1.5 1.5 0 0 1 7.2 20z"/><path d="M9 9V5h6v4"/><path d="M12 13c1.4 1.6 2 2.5 2 3.3a2 2 0 0 1-4 0c0-.8.6-1.7 2-3.3z"/></svg></div><h3>Wagi-San Care</h3><p>Gentle moisturising cream for external intimate skin care.</p><span class="soon">Coming soon</span><div class="pprice">19,90 €</div></article>
+      <article class="prod"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="#ff9ac8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c-3.6 0-6-2.6-6-6 0-3.8 3.2-6.2 6-11 2.8 4.8 6 7.2 6 11 0 3.4-2.4 6-6 6z"/><path d="M9.3 15.2c.6 1.5 1.6 2.3 2.9 2.5"/></svg></div><h3>Wagi-San Trainer</h3><p>Ergonomic pelvic floor training device, with instructions and training program.</p><span class="soon">Coming soon</span><div class="pprice">49,90 €</div></article>
+      <article class="prod"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="#ff9ac8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="9" width="8" height="12" rx="2"/><path d="M10 9V6h4v3M14 6h3.5M17.5 4v4"/><path d="M19.5 3.5h.01M21 6h.01M19.5 8.5h.01"/></svg></div><h3>Wagi-San Refresh</h3><p>Gentle care spray for external intimate use.</p><span class="soon">Coming soon</span><div class="pprice">14,90 €</div></article>
+      <article class="prod"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="#ff9ac8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h13v4a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z"/><path d="M17 11.5h1.5a2.5 2.5 0 0 1 0 5H16.6"/><path d="M8 7c0-1 .8-1.3.8-2.3M12 7c0-1 .8-1.3.8-2.3"/></svg></div><h3>Wagi-San Tea</h3><p>Herbal tea for a daily relaxation and wellness routine.</p><span class="soon">Coming soon</span><div class="pprice">12,90 €</div></article>
+    </div>
+
+    <div class="flag">
+      <div>
+        <span class="lbl">Flagship · Coming soon</span>
+        <h3>Wagi-San Total – complete wellness package</h3>
+        <ul>
+          <li>Selected Wagi-San products</li>
+          <li>12-week training program</li>
+          <li>Pelvic floor training guide</li>
+          <li>Relaxation and mobility exercises</li>
+          <li>Online coaching and progress tracking</li>
+        </ul>
+      </div>
+      <div class="side">
+        <div class="amt"><small>Package price</small>199,90 €</div>
+        <div class="vat">incl. VAT</div>
+        <a class="btn light sm" href="mailto:janilautala25@gmail.com?subject=Wagi-San%20pre-order">✉ Pre-order / enquiry</a>
+      </div>
+    </div>
+
+    <div class="who">
+      <h3>Who it's for</h3>
+      <div class="whogrid">
+        <div>Women who want to train their pelvic floor</div>
+        <div>Women returning to exercise after childbirth, following professional guidance</div>
+        <div>Women supporting their wellbeing through menopause</div>
+        <div>Women who want to improve body control and mobility</div>
+      </div>
+    </div>
+
+    <div class="preorder"><a class="btn" href="mailto:janilautala25@gmail.com?subject=Wagi-San%20pre-order">✉ Pre-order / enquiry</a></div>
+    <p class="pnote">Products coming soon. Pelvic floor symptoms such as leakage or pain need a proper assessment, ideally by a pelvic floor physiotherapist. No medical treatment claims are made.</p>
   </section>
 </main>
 
