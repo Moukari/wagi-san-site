@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wagi-San™ – Total wellness training for women</title>
+<meta name="description" content="Wagi-San™ total wellness training for women: pelvic floor strengthening, pelvic care, recovery and stress care. A little training, plenty of recovery!">
+<meta property="og:title" content="Wagi-San™ – Total wellness training for women">
+<meta property="og:description" content="A little training, plenty of recovery! Women-only program with trainer Jani Lautala. 49,90 €/month incl. VAT.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23000'/%3E%3Ccircle cx='50' cy='50' r='30' fill='%23d7263d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#ff7eb6;--magenta:#e6339a;--deep:#b3126f;--red:#d7263d;--ink:#0a0a0c;--card:#141217;--line:#3a2030;--text:#f4eef2;--muted:#c9b8c3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--text);font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.jp{font-family:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif}
+/* HERO */
+.hero{position:relative;text-align:center;padding:56px 0 0;background:radial-gradient(ellipse at 50% 100%,rgba(230,51,154,.28),transparent 60%),linear-gradient(#0a0a0c,#150812);overflow:hidden}
+.petals{position:absolute;inset:0;pointer-events:none}
+.petals i{position:absolute;top:-30px;width:14px;height:11px;background:linear-gradient(135deg,#ffc2dc,#ff7eb6);border-radius:80% 0 80% 0;opacity:.85;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(900px) rotate(540deg) translateX(60px)}}
+.kanji{font-size:clamp(2.6rem,10vw,5.2rem);font-weight:900;letter-spacing:.08em;background:linear-gradient(180deg,#fff,#ff9ac8 55%,#e6339a);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.15}
+.kana{font-size:1.05rem;letter-spacing:.5em;color:var(--pink);margin-top:4px}
+.brand{font-size:clamp(1.6rem,5vw,2.4rem);font-weight:700;margin-top:18px;letter-spacing:.02em}
+.brand sup{font-size:.45em;color:var(--pink)}
+.tag{margin:6px auto 0;max-width:640px;font-weight:300;font-size:clamp(1.05rem,3vw,1.35rem);color:var(--muted)}
+.badge{display:inline-block;margin:26px 0 0;padding:12px 28px;border-radius:999px;background:linear-gradient(90deg,var(--deep),var(--magenta));font-weight:600;font-size:clamp(1rem,3.4vw,1.25rem);box-shadow:0 0 0 2px rgba(255,126,182,.4),0 10px 40px rgba(230,51,154,.45)}
+.scene{display:block;width:100%;max-width:900px;margin:30px auto 0;height:auto}
+/* BENEFITS */
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:34px 0 10px}
+.chip{padding:9px 18px;border:1px solid var(--magenta);border-radius:999px;font-size:.92rem;color:#ffd3e6;background:rgba(230,51,154,.08)}
+.chip:before{content:"✿ ";color:var(--pink)}
+/* BANNER */
+.banner{margin:40px 0;padding:34px 22px;text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(90deg,transparent,rgba(230,51,154,.14),transparent)}
+.banner p{font-family:'Noto Serif JP',serif;font-size:clamp(1.3rem,4.6vw,2.2rem);font-weight:600;color:#ffe3ef}
+.banner span{color:var(--pink)}
+h2{font-family:'Noto Serif JP',serif;font-size:clamp(1.5rem,5vw,2.1rem);text-align:center;margin:56px 0 8px;color:#fff}
+h2:after{content:"";display:block;width:64px;height:3px;margin:12px auto 0;background:linear-gradient(90deg,var(--red),var(--magenta));border-radius:3px}
+.sub{text-align:center;color:var(--muted);margin-bottom:28px}
+/* STEPS */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:18px}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 22px 24px;overflow:hidden}
+.step:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--red),var(--magenta))}
+.num{width:44px;height:44px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-weight:700;font-size:1.2rem;box-shadow:0 0 0 4px rgba(215,38,61,.25)}
+.step h3{margin:14px 0 4px;font-size:1.12rem;color:#ffd3e6}
+.time{display:inline-block;font-size:.8rem;color:var(--pink);border:1px solid var(--line);padding:2px 10px;border-radius:999px;margin-bottom:10px}
+.step p{color:var(--muted);font-size:.95rem}
+/* two cols */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 24px}
+.panel h3{font-family:'Noto Serif JP',serif;font-size:1.3rem;margin-bottom:14px;color:var(--pink)}
+.panel ul{list-style:none}
+.panel li{padding:9px 0 9px 30px;position:relative;border-bottom:1px dashed #2c1d27;color:#eadde5;font-size:.96rem}
+.panel li:last-child{border-bottom:0}
+.panel li:before{content:"✿";position:absolute;left:0;top:9px;color:var(--magenta)}
+/* PRICE */
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:8px}
+.price{border-radius:20px;padding:34px 24px;text-align:center;border:1px solid var(--line);background:var(--card)}
+.price.main{background:linear-gradient(160deg,#4a0b2c,#b3126f 70%,#e6339a);border:0;box-shadow:0 20px 60px rgba(230,51,154,.3)}
+.price .lbl{font-size:.9rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.price .amt{font-size:clamp(2.4rem,9vw,3.4rem);font-weight:700;line-height:1.1;margin:10px 0 2px}
+.price .amt small{font-size:.38em;font-weight:400}
+.price .vat{opacity:.85;font-size:.9rem}
+.price p.d{margin-top:12px;font-size:.95rem;color:#f4dbe8}
+.price:not(.main) .amt{color:var(--pink)}
+.price:not(.main) p.d{color:var(--muted)}
+/* CONTACT */
+.contact{margin:60px 0 0;padding:56px 20px 70px;text-align:center;background:radial-gradient(ellipse at 50% 0,rgba(215,38,61,.25),transparent 65%),#0d0710;border-top:1px solid var(--line)}
+.contact h2{margin-top:0}
+.trainer{font-size:1.15rem;margin:10px 0 22px}
+.trainer b{color:var(--pink)}
+.btn{display:inline-block;padding:16px 34px;border-radius:999px;background:linear-gradient(90deg,var(--red),var(--magenta));color:#fff;text-decoration:none;font-weight:600;font-size:1.05rem;box-shadow:0 10px 36px rgba(230,51,154,.45);transition:transform .15s}
+.btn:hover,.btn:focus{transform:translateY(-2px)}
+.mail{margin-top:16px;color:var(--muted);font-size:.95rem}
+.mail a{color:var(--pink)}
+footer{padding:26px 20px 40px;text-align:center;color:#8d7a86;font-size:.82rem;background:#0d0710}
+@media (prefers-reduced-motion:reduce){.petals i{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="petals" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="kanji jp" lang="ja">和義さん</div>
+    <div class="kana jp" lang="ja">ワギさん</div>
+    <h1 class="brand">Wagi-San<sup>™</sup></h1>
+    <p class="tag">Total wellness training for women</p>
+    <div class="badge">A little training, plenty of recovery!</div>
+
+    <svg class="scene" viewBox="0 0 900 330" role="img" aria-label="Mount Fuji with a red sun, a torii gate and cherry blossoms">
+      <defs>
+        <linearGradient id="fuji" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d4e4"/><stop offset=".28" stop-color="#8a3a66"/><stop offset="1" stop-color="#2a0c20"/></linearGradient>
+        <radialGradient id="glow"><stop offset="0" stop-color="#d7263d" stop-opacity=".55"/><stop offset="1" stop-color="#d7263d" stop-opacity="0"/></radialGradient>
+        <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a14"/><stop offset="1" stop-color="#0a0a0c"/></linearGradient>
+      </defs>
+      <circle cx="450" cy="150" r="150" fill="url(#glow)"/>
+      <circle cx="450" cy="140" r="72" fill="#d7263d"/>
+      <path d="M130 300 L370 120 L410 150 L450 110 L490 150 L530 120 L770 300 Z" fill="url(#fuji)"/>
+      <path d="M370 120 L410 150 L450 110 L490 150 L530 120 L505 100 L450 82 L395 100 Z" fill="#fff" opacity=".9" transform="translate(0,6)"/>
+      <path d="M0 300 Q220 270 450 292 T900 288 V330 H0Z" fill="url(#ground)"/>
+      <!-- torii -->
+      <g fill="#d7263d" transform="translate(95,150)">
+        <path d="M-18 14 Q95 -6 208 14 L200 30 Q95 12 -10 30 Z"/>
+        <rect x="14" y="36" width="168" height="12" rx="2"/>
+        <rect x="32" y="30" width="18" height="140"/>
+        <rect x="146" y="30" width="18" height="140"/>
+        <rect x="88" y="26" width="20" height="14"/>
+      </g>
+      <!-- branches -->
+      <g stroke="#3a1a2b" stroke-width="7" fill="none" stroke-linecap="round">
+        <path d="M900 40 Q790 60 720 120 T610 170"/><path d="M790 66 Q770 30 740 20"/><path d="M700 130 Q690 160 650 180"/>
+      </g>
+      <g fill="#ff9ac8">
+        <circle cx="610" cy="170" r="9"/><circle cx="650" cy="180" r="8" fill="#ffc2dc"/><circle cx="700" cy="130" r="10"/><circle cx="740" cy="20" r="9" fill="#ffc2dc"/><circle cx="720" cy="120" r="9"/><circle cx="790" cy="66" r="11"/><circle cx="840" cy="48" r="9" fill="#ffc2dc"/><circle cx="760" cy="95" r="8"/><circle cx="680" cy="150" r="7" fill="#ffc2dc"/><circle cx="870" cy="35" r="8"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="chips" aria-label="Benefits">
+    <span class="chip">Women-only program</span>
+    <span class="chip">Hormonal balance support</span>
+    <span class="chip">Pelvic care and improvement</span>
+    <span class="chip">Pelvic floor strengthening</span>
+    <span class="chip">Recovery and stress care</span>
+  </div>
+
+  <section class="banner"><p>A toned body, <span>a balanced pelvis</span>, healthy every day.</p></section>
+
+  <section id="program">
+    <h2>Daily wellness program</h2>
+    <p class="sub">Light, effective – supports the recovery of body and mind.</p>
+    <div class="steps">
+      <article class="step"><div class="num">1</div><h3>Loosen up &amp; wake up</h3><span class="time">5 min</span><p>Gentle stretches to wake the body and boost circulation and flexibility.</p></article>
+      <article class="step"><div class="num">2</div><h3>Core training</h3><span class="time">10–15 min</span><p>Core stability, posture and pelvic support.</p></article>
+      <article class="step"><div class="num">3</div><h3>Pelvic floor training</h3><span class="time">5–10 min</span><p>Strengthens the pelvic floor, stabilizes the pelvic area and improves flexibility and circulation.</p></article>
+      <article class="step"><div class="num">4</div><h3>Recovery &amp; relaxation</h3><span class="time">10 min</span><p>Cool-down, relaxation and balancing the autonomic nervous system.</p></article>
+    </div>
+  </section>
+
+  <section style="margin-top:56px">
+    <div class="cols">
+      <div class="panel">
+        <h3>What's included</h3>
+        <ul>
+          <li>A training plan tailored to each woman</li>
+          <li>Pelvic floor strengthening and activation</li>
+          <li>Pelvic care and conditioning: flexibility, better circulation, releasing tension</li>
+          <li>Body maintenance and recovery habits</li>
+          <li>Support for menopause symptoms, stress and sleep quality</li>
+          <li>Simple self-care guidance for daily life and work</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Recommended for you if you want to…</h3>
+        <ul>
+          <li>Strengthen your pelvic floor</li>
+          <li>Ease pelvic discomfort</li>
+          <li>Improve your body's recovery</li>
+          <li>Feel less tired and get a toned body</li>
+          <li>Balance body and mind</li>
+          <li>Live healthily, your own way</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2>Pricing</h2>
+    <div class="prices">
+      <div class="price main">
+        <div class="lbl">Wagi-San™ program</div>
+        <div class="amt">49,90 €<small> / month</small></div>
+        <div class="vat">incl. VAT</div>
+      </div>
+      <div class="price">
+        <div class="lbl">Add-on service</div>
+        <div class="amt">19,90 €<small> / month</small></div>
+        <div class="vat">incl. VAT</div>
+        <p class="d">Personal coaching plan and program customization.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="trainer">Wagi-San trainer <b>Jani Lautala</b></p>
+    <a class="btn" href="mailto:janilautala25@gmail.com?subject=Wagi-San%20wellness%20training">✉ Contact the trainer</a>
+    <p class="mail"><a href="mailto:janilautala25@gmail.com">janilautala25@gmail.com</a></p>
+  </div>
+</section>
+<footer>Wagi-San™ · 和義さん · ワギさん · wagi-san.com</footer>
+
+<script>
+(function(){var p=document.querySelector('.petals');if(!p)return;for(var i=0;i<18;i++){var e=document.createElement('i');e.style.left=(Math.random()*100)+'%';e.style.animationDuration=(7+Math.random()*8)+'s';e.style.animationDelay=(-Math.random()*12)+'s';e.style.transform='scale('+(0.7+Math.random()*0.9)+')';p.appendChild(e);}})();
+</script>
+</body>
+</html>
