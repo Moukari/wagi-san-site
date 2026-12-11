@@ -121,6 +121,8 @@ footer{padding:26px 20px 40px;text-align:center;color:#8d7a86;font-size:.82rem;b
 .preorder{text-align:center;margin-top:22px}
 @media (max-width:720px){.flag{grid-template-columns:1fr;padding:28px 22px}.prods{grid-template-columns:repeat(2,1fr);gap:12px}.prod{padding:20px 12px 16px}}
 @media (max-width:400px){.prods{grid-template-columns:1fr}.topnav a{padding:5px 10px;font-size:.86rem}}
+.hero-logo{display:block;width:min(820px,94vw);height:auto;margin:8px auto 18px;border-radius:14px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 </head>
 <body>
@@ -138,39 +140,11 @@ footer{padding:26px 20px 40px;text-align:center;color:#8d7a86;font-size:.82rem;b
 <header class="hero">
   <div class="petals" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="kanji jp" lang="ja">和義さん</div>
-    <div class="kana jp" lang="ja">ワギさん</div>
-    <h1 class="brand">Wagi-San<sup>™</sup></h1>
+    <h1 class="sr-only">Wagi-San – Pelvic Wellness</h1>
+    <img class="hero-logo" src="logo.jpg" alt="Wagi-San Pelvic Wellness logo with a woman's silhouette, Mount Fuji, a torii gate and cherry blossoms" width="1200" height="800">
     <p class="tag">Total wellness training for women</p>
     <div class="badge">A little training, plenty of recovery!</div>
 
-    <svg class="scene" viewBox="0 0 900 330" role="img" aria-label="Mount Fuji with a red sun, a torii gate and cherry blossoms">
-      <defs>
-        <linearGradient id="fuji" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d4e4"/><stop offset=".28" stop-color="#8a3a66"/><stop offset="1" stop-color="#2a0c20"/></linearGradient>
-        <radialGradient id="glow"><stop offset="0" stop-color="#d7263d" stop-opacity=".55"/><stop offset="1" stop-color="#d7263d" stop-opacity="0"/></radialGradient>
-        <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a14"/><stop offset="1" stop-color="#0a0a0c"/></linearGradient>
-      </defs>
-      <circle cx="450" cy="150" r="150" fill="url(#glow)"/>
-      <circle cx="450" cy="140" r="72" fill="#d7263d"/>
-      <path d="M130 300 L370 120 L410 150 L450 110 L490 150 L530 120 L770 300 Z" fill="url(#fuji)"/>
-      <path d="M370 120 L410 150 L450 110 L490 150 L530 120 L505 100 L450 82 L395 100 Z" fill="#fff" opacity=".9" transform="translate(0,6)"/>
-      <path d="M0 300 Q220 270 450 292 T900 288 V330 H0Z" fill="url(#ground)"/>
-      <!-- torii -->
-      <g fill="#d7263d" transform="translate(95,150)">
-        <path d="M-18 14 Q95 -6 208 14 L200 30 Q95 12 -10 30 Z"/>
-        <rect x="14" y="36" width="168" height="12" rx="2"/>
-        <rect x="32" y="30" width="18" height="140"/>
-        <rect x="146" y="30" width="18" height="140"/>
-        <rect x="88" y="26" width="20" height="14"/>
-      </g>
-      <!-- branches -->
-      <g stroke="#3a1a2b" stroke-width="7" fill="none" stroke-linecap="round">
-        <path d="M900 40 Q790 60 720 120 T610 170"/><path d="M790 66 Q770 30 740 20"/><path d="M700 130 Q690 160 650 180"/>
-      </g>
-      <g fill="#ff9ac8">
-        <circle cx="610" cy="170" r="9"/><circle cx="650" cy="180" r="8" fill="#ffc2dc"/><circle cx="700" cy="130" r="10"/><circle cx="740" cy="20" r="9" fill="#ffc2dc"/><circle cx="720" cy="120" r="9"/><circle cx="790" cy="66" r="11"/><circle cx="840" cy="48" r="9" fill="#ffc2dc"/><circle cx="760" cy="95" r="8"/><circle cx="680" cy="150" r="7" fill="#ffc2dc"/><circle cx="870" cy="35" r="8"/>
-      </g>
-    </svg>
   </div>
 </header>
 
